@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "NEXT Gestão Automotiva",
+    "slug": "next-expo",
+    "version": "1.0.0",
+    "scheme": "nextautomotiva",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": ["expo-router"],
+    "web": { "bundler": "metro" },
+    "android": { "package": "com.next.gestaoautomotiva" },
+    "ios": { "bundleIdentifier": "com.next.gestaoautomotiva", "supportsTablet": true }
+  }
+}
